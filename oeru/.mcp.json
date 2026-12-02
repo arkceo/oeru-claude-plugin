@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oeru": {
+      "type": "http",
+      "url": "https://oeru.com/api/mcp"
+    }
+  }
+}

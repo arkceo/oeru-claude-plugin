@@ -1,0 +1,17 @@
+{
+  "name": "oeru",
+  "owner": {
+    "name": "Fortifi Sdn Bhd",
+    "url": "https://oeru.com"
+  },
+  "metadata": {
+    "description": "Oeru's plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "oeru",
+      "source": "./oeru",
+      "description": "Get real-world jobs done in Malaysia by verified people, planned in Claude and booked on oeru.com."
+    }
+  ]
+}
