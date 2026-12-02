@@ -18,5 +18,9 @@
     "planning"
   ],
   "privacyPolicyUrl": "https://oeru.com/en/legal/privacy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/arkceo/oeru-claude-plugin",
+  "documentationUrl": "https://oeru.com/connect",
+  "supportUrl": "mailto:support@oeru.com",
+  "termsOfServiceUrl": "https://oeru.com/en/legal/terms"
 }
