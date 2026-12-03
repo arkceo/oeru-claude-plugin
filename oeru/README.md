@@ -25,15 +25,19 @@ You need an Oeru account. Jobs are in Malaysia only: Kuala Lumpur, Petaling Jaya
 
 ## What Oeru does
 
-**Open now**, done by hand at your home, on your car or around town:
+From gig work to professional work, across nine directories:
 
-- Car: wash and detail it at home, take it for its Puspakom inspection, replace a flat battery where it's parked, change a punctured tyre
-- Home: service an aircon, fix a leaking tap, clear a blocked drain, deep clean before you move in or out
-- Repairs and set-up: assemble flat-pack furniture, mount a TV, change a lock, fix the Wi-Fi
-- Moving: move a room or a few boxes, pack the home for moving day, take an old mattress away
-- Pets and errands: groom the dog, take a pet to the vet and back, queue for you, buy and bring the groceries
+- Transport & Vehicles: take the car for its Puspakom inspection, change a flat battery where it's parked, move a sofa
+- Learning & Leisure: decorate for a birthday or a kenduri, film a wedding, makeup and hair at home
+- Money & Insurance: file Form C company tax, an annual accounts audit, an SST return, an appeal on a tax assessment
+- Law & Government: SSM annual return, a letter of demand, a tenancy agreement, a trademark application, a will
+- Business Services: set up a POS system, service a generator, shred office documents, train your safety committee
+- Food & Shopping: a wet market run, a rose bouquet, a festive hamper, a cake taken to the venue upright
+- Health & Care: walk the dog, pet-sit at home, take a pet to the vet and back
+- Land & Building: cut the grass, check the roof, a gutter inspection
+- Home & Repairs: service an aircon, unclog a sink, install a water heater, deep clean before you move
 
-**Rolling out next**, licensed professional work: company tax and audits, SSM returns, agreements, wills and trademarks, each done by a licensed firm named on the job with its licence. Then whole projects, such as planning a birthday party or starting a café, from first step to last. When a job or an area is not open yet, Oeru tells you plainly.
+When a job or an area is not open yet, Oeru tells you plainly.
 
 ## Examples
 
