@@ -1,6 +1,6 @@
 # Oeru for Claude
 
-Oeru gets real-world jobs done in Malaysia by verified people: errands, cleaning, repairs, deliveries, flowers and gifts, lessons, papers and more. Tell Claude what you need in your own words. Claude plans it with Oeru: each step's service, the Worker who does it, the price in ringgit and the time, with one total. You book and pay on oeru.com, or on Oeru's card in Claude, with your own press. Claude never books or pays for you.
+Claude plans. Oeru finishes it. Oeru gets real-world jobs done in Malaysia by verified people. Tell Claude what you need in your own words. Claude plans it with Oeru: each step's service, the Worker who does it, the price in ringgit and the time, with one total. You book and pay on oeru.com, or on Oeru's card in Claude, with your own press. Claude never books or pays for you.
 
 ## What is in this plugin
 
@@ -21,12 +21,25 @@ Oeru gets real-world jobs done in Malaysia by verified people: errands, cleaning
 2. On the first Oeru call, Claude opens Oeru's sign-in page. Sign in or register on oeru.com and allow Claude to read and plan for you (OAuth 2.0). You can revoke this at any time on oeru.com.
 3. To book with a card, link it and set its limits on oeru.com.
 
-You need an Oeru account. Jobs are in Malaysia only.
+You need an Oeru account. Jobs are in Malaysia only: Kuala Lumpur, Petaling Jaya, Subang Jaya and Shah Alam first.
+
+## What Oeru does
+
+**Open now**, done by hand at your home, on your car or around town:
+
+- Car: wash and detail it at home, take it for its Puspakom inspection, replace a flat battery where it's parked, change a punctured tyre
+- Home: service an aircon, fix a leaking tap, clear a blocked drain, deep clean before you move in or out
+- Repairs and set-up: assemble flat-pack furniture, mount a TV, change a lock, fix the Wi-Fi
+- Moving: move a room or a few boxes, pack the home for moving day, take an old mattress away
+- Pets and errands: groom the dog, take a pet to the vet and back, queue for you, buy and bring the groceries
+
+**Rolling out next**, licensed professional work: company tax and audits, SSM returns, agreements, wills and trademarks, each done by a licensed firm named on the job with its licence. Then whole projects, such as planning a birthday party or starting a café, from first step to last. When a job or an area is not open yet, Oeru tells you plainly.
 
 ## Examples
 
 - "Get my car washed in Petaling Jaya on Saturday morning."
 - "Take my car to Puspakom, then wash the car."
+- "We're moving house in Kuala Lumpur on the 20th."
 - "My aircon is not cold, can someone come tomorrow?"
 - "Service the aircons in our office next week."
 

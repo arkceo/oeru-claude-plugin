@@ -1,7 +1,7 @@
 {
   "name": "oeru",
   "displayName": "Oeru",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Get real-world jobs done in Malaysia by verified people. Claude plans the ask with Oeru: each step's service, Worker, price in ringgit and time, with one total. The person books and pays on oeru.com with their own press.",
   "author": {
     "name": "Fortifi Sdn Bhd",
